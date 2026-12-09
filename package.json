@@ -20,7 +20,7 @@
     "test"
   ],
   "author": "idunerg@gmail.com",
-  "license": "Apache-2.0",
+  "license": "0BSD",
   "bugs": {
     "url": "https://github.com/grenudi/proctoredu-integration-test/issues"
   },
